@@ -1,0 +1,16 @@
+{
+  "name": "this-digital-planner-life-2027",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Shared codebase for This Digital Planner Life editions.",
+  "scripts": {
+    "build:demo": "node scripts/build.mjs demo",
+    "build:buyer": "node scripts/build.mjs buyer",
+    "build:online": "node scripts/build.mjs online",
+    "test:builds": "node scripts/test-builds.mjs",
+    "preview:demo": "node scripts/serve.mjs demo",
+    "preview:buyer": "node scripts/serve.mjs buyer",
+    "preview:online": "node scripts/serve.mjs online"
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "id": "paper-petal-buyer",
+  "name": "This Digital Planner Life — Buyer Version",
+  "short_name": "Life Planner",
+  "description": "A calm, private, offline-ready life and budget planner.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#f8f5ef",
+  "theme_color": "#f8f5ef",
+  "categories": ["finance", "productivity", "lifestyle"],
+  "prefer_related_applications": false,
+  "icons": [{ "src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable" }]
+}

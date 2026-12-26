@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f8f5ef">
+  <meta name="description" content="A calm, private, offline-ready life and budget planner.">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="default">
+  <meta name="apple-mobile-web-app-title" content="This Digital Planner Life">
+  <title>This Digital Planner Life — 2027 Life Planner</title>
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" href="icon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar" id="sidebar">
+      <a class="brand" href="#today" aria-label="This Digital Planner Life home">
+        <span class="brand-mark">p<span>&</span>p</span>
+        <span class="brand-name">this digital planner life<small>YOUR LIFE, IN BLOOM</small></span>
+      </a>
+      <div class="sidebar-label">YOUR PLANNER</div>
+      <nav class="primary-nav" aria-label="Main navigation">
+        <button class="nav-link active" data-page="today"><span class="nav-icon">◷</span><span>Dashboard</span><span class="nav-count" id="todayCount"></span></button>
+        <button class="nav-link" data-page="calendar"><span class="nav-icon">▦</span><span>Calendar</span></button>
+        <button class="nav-link" data-page="tasks"><span class="nav-icon">☷</span><span>Tasks & projects</span><span class="nav-count" id="taskCount"></span></button>
+        <button class="nav-link" data-page="habits"><span class="nav-icon">◌</span><span>Habits</span></button>
+        <button class="nav-link" data-page="money"><span class="nav-icon">＄</span><span>Money</span><span class="nav-count" id="billCount"></span></button>
+        <button class="nav-link" data-page="goals"><span class="nav-icon">◎</span><span>Goals</span></button>
+        <button class="nav-link" data-page="home"><span class="nav-icon">⌂</span><span>Home</span></button>
+        <button class="nav-link" data-page="notes"><span class="nav-icon">▤</span><span>Notes & journal</span></button>
+      </nav>
+      <div class="sidebar-bottom">
+        <div class="sidebar-year"><span class="year-spark">✳</span><span><b>Make room for what matters.</b><small>Your little corner of calm.</small></span></div>
+        <button class="nav-link" data-page="settings"><span class="nav-icon">⚙</span><span>Settings</span></button>
+        <button class="nav-link" data-page="help"><span class="nav-icon">?</span><span>Quick guide</span></button>
+        <div class="privacy-note"><span>♧</span> Your planner stays on this device</div>
+      </div>
+    </aside>
+
+    <main class="main-area">
+      <header class="topbar">
+        <button id="menuToggle" class="icon-button mobile-menu" aria-label="Open menu">☰</button>
+        <div class="crumb"><span class="crumb-dot"></span><span id="crumbText">TODAY</span><span class="pill sample-pill" id="sampleBadge" hidden>SAMPLE ENTRIES</span></div>
+        <div class="top-actions">
+          <div class="search-wrap"><span aria-hidden="true">⌕</span><input id="globalSearch" type="search" placeholder="Search your planner" aria-label="Search your planner"><kbd>/</kbd><div class="search-results" id="searchResults"></div></div>
+          <button id="installApp" class="icon-button install-button" data-action="install-app" aria-label="Install this app" title="Install this app">⇩</button>
+          <button id="themeToggle" class="icon-button" aria-label="Toggle dark mode" title="Toggle dark mode">☾</button>
+          <button id="topAdd" class="button button-primary"><span>＋</span><span class="add-label">New</span></button>
+        </div>
+      </header>
+      <div id="appContent" class="content-area" tabindex="-1"></div>
+      <footer class="app-footer"><span>this digital planner life</span><i>Make a little space for yourself.</i><span>2027 · YOUR LIFE PLANNER</span></footer>
+    </main>
+  </div>
+  <nav class="mobile-nav" aria-label="Quick navigation">
+    <button data-page="today" class="active"><span>◷</span>Dashboard</button>
+    <button data-page="calendar"><span>▦</span>Calendar</button>
+    <button data-page="tasks"><span>☷</span>Tasks</button>
+    <button data-page="money"><span>＄</span>Money</button>
+    <button data-page="more"><span>···</span>More</button>
+  </nav>
+  <div id="modalRoot"></div>
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+  <script src="build-config.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
