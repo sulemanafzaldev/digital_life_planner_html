@@ -33,3 +33,14 @@
   .setting-row .button{align-self:flex-start}
   .settings-section,.settings-section:first-child{padding:15px}
 }
+
+/* Keep the dashboard's seven day habit grid inside its card at every width. */
+.habit-week--compact{
+  width:100%;
+  min-width:0;
+  grid-template-columns:minmax(0,2.6fr) repeat(7,minmax(0,1fr));
+  gap:clamp(1px,.45vw,5px);
+}
+.habit-week--compact .habit-name{min-width:0}
+.habit-week--compact .habit-cell{min-width:0;display:grid;place-items:center;padding:4px 0}
+.habit-week--compact .habit-dot{width:min(26px,100%);height:auto;aspect-ratio:1}
